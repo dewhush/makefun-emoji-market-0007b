@@ -2,6 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 // HEADSTONE: Bitcoin below its own grave — -50% YTD, $4B liquidated, record ETF outflows.
 // One glyph, no words: the market's obituary for today.
+// Dec 5 2026: BTC -14% day, -50% YTD, $4B liquidated, Fear&Greed 9 — a funeral, not a dip.
 const EMOJI = "\u{1FAA6}";
 
 function assertSingleEmoji(value: string): void {
